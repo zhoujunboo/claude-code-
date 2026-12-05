@@ -1,0 +1,10 @@
+{
+  "id": "20261205-rss-openssh-switch-default-key-type-generated-to-ecdsa-nistp384",
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "sourceUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "summary": "",
+  "tags": [
+    "ai"
+  ],
+  "status": "draft"
+}
