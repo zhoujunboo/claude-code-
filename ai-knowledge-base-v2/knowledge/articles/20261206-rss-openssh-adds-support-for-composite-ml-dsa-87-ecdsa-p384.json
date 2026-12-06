@@ -1,0 +1,10 @@
+{
+  "id": "20261206-rss-openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "sourceUrl": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "summary": "",
+  "tags": [
+    "ai"
+  ],
+  "status": "draft"
+}
